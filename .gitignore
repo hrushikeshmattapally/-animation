@@ -1,0 +1,8 @@
+first-order-model/venv/
+venv/
+__pycache__/
+*.pyc
+
+first-order-model/checkpoints/
+*.pth
+*.tar
